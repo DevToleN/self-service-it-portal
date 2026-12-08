@@ -1,0 +1,16 @@
+{
+  "slug": "phishing-check",
+  "title": "Check a suspicious email or link safely",
+  "summary": "Pause before clicking. A few quick checks can help you spot a message pretending to be someone you trust.",
+  "read_time_minutes": 3,
+  "fix_time_minutes": 2,
+  "tags": ["phishing", "email", "suspicious link", "security", "report"],
+  "symptoms": ["a message asks for my password", "an email feels urgent or unusual", "a link looks strange"],
+  "steps": [
+    {"title": "Pause and do not click", "details": "Do not open attachments, follow links, reply, or enter your password. A message that creates panic or promises a surprise may be trying to rush you."},
+    {"title": "Check who really sent it", "details": "Read the full sender address, not just the display name. Look for misspellings or an address that does not match the person or company."},
+    {"title": "Check the link without opening it", "details": "On a computer, point at the link and read the address preview. On a phone, press and hold only if your device shows a safe preview. If unsure, do not open it."},
+    {"title": "Verify using a separate route", "details": "Contact the person using a phone number or chat you already trust. Do not use contact details provided in the suspicious message."},
+    {"title": "Report it to IT", "details": "Use your company’s report-phishing button or send the message to IT using the approved process. If you already entered your password, contact IT right away and change it from the official sign-in page."}
+  ]
+}

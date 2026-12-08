@@ -1,0 +1,16 @@
+{
+  "slug": "mobile-email",
+  "title": "Add work email to your phone",
+  "summary": "Set up work email using the company-approved app and keep your phone protected.",
+  "read_time_minutes": 3,
+  "fix_time_minutes": 8,
+  "tags": ["phone", "mobile", "email", "new starter", "setup", "sign in"],
+  "symptoms": ["I need work email on my phone", "my work email stopped syncing", "I cannot add my work account"],
+  "steps": [
+    {"title": "Check your company’s phone rules", "details": "Use the work email app and phone setup steps recommended by your company. Some organizations require a security app or device approval first."},
+    {"title": "Install the approved email app", "details": "Get the app from your phone’s official app store or company app catalog. Do not install email apps from links in unexpected messages."},
+    {"title": "Add your work account", "details": "Choose the work or school account option and sign in with your company email. Complete the sign-in check if asked."},
+    {"title": "Allow only the required settings", "details": "Follow the company prompts to protect work information. If a prompt asks to erase your phone or grant access you do not understand, pause and ask IT."},
+    {"title": "Send a test message", "details": "Wait for your inbox to load, then send yourself a short test message. If new mail does not arrive, check your internet connection and reopen the app."}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "cloud-backups",
+  "title": "Turn on automatic file backups",
+  "summary": "Save work files to your company’s approved cloud storage so they stay available if your device is lost or damaged.",
+  "read_time_minutes": 3,
+  "fix_time_minutes": 10,
+  "tags": ["backup", "cloud storage", "files", "sync", "new starter", "OneDrive", "Drive"],
+  "symptoms": ["I am not sure my files are backed up", "files are missing on another device", "I need to protect work documents"],
+  "steps": [
+    {"title": "Find the approved storage app", "details": "Open the cloud storage app your company provided. If you are unsure which one to use, check your welcome guide or ask IT before uploading work files."},
+    {"title": "Sign in with your work account", "details": "Use your company email and password. Complete the sign-in check if asked."},
+    {"title": "Choose work folders to sync", "details": "Follow the app’s setup prompts to back up your work folders, such as Documents or Desktop. Keep personal files out of company storage unless your policy allows them."},
+    {"title": "Check the sync status", "details": "Look for a message such as “Up to date” or a green check mark. A moving or spinning symbol usually means files are still uploading."},
+    {"title": "Confirm one file is available", "details": "Open the storage app’s website and check that a recent work file appears. Do not delete the original until the upload has finished."}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "software-access",
+  "title": "Request access to a work app",
+  "summary": "Ask for the right app or permission with the details your manager and IT team need to approve it quickly.",
+  "read_time_minutes": 2,
+  "fix_time_minutes": 5,
+  "tags": ["software", "app", "access", "permission", "request", "new starter"],
+  "symptoms": ["I cannot open a work app", "I need software installed", "the app says I do not have permission"],
+  "steps": [
+    {"title": "Check the company app list", "details": "Look in your company’s software catalog or new-starter guide first. Some apps are available to install without a separate request."},
+    {"title": "Ask your manager to approve", "details": "Confirm with your manager that the app is needed for your role and that the cost is approved, if there is one."},
+    {"title": "Send an access request", "details": "Use your company’s IT request form. Include the app name, what you need to do, your device, and any deadline."},
+    {"title": "Include the exact message", "details": "If you see an error, copy its wording or attach a screenshot that does not expose customer or personal information."},
+    {"title": "Wait for the approval notice", "details": "IT may need approval or a license before access is added. Do not install software from unofficial websites while you wait."}
+  ]
+}

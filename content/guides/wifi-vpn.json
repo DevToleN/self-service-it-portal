@@ -1,0 +1,16 @@
+{
+  "slug": "wifi-vpn",
+  "title": "Fix slow Wi-Fi or a dropped work connection",
+  "summary": "Try a few safe checks to restore a steady connection at home or in the office.",
+  "read_time_minutes": 3,
+  "fix_time_minutes": 6,
+  "tags": ["wifi", "wireless", "internet", "vpn", "remote work", "connection"],
+  "symptoms": ["pages take a long time to load", "my work connection keeps disconnecting", "I cannot reach company tools"],
+  "steps": [
+    {"title": "Check whether other sites work", "details": "Open a familiar public website. If it also fails, the issue may be your Wi-Fi or internet service rather than a work app."},
+    {"title": "Move closer to the router", "details": "If you are at home, move closer to your Wi-Fi router or try a wired connection if one is available. Walls and distance can weaken the signal."},
+    {"title": "Reconnect to Wi-Fi", "details": "Turn Wi-Fi off for ten seconds, then turn it back on and reconnect to your usual network. Avoid public Wi-Fi for work unless your company says it is safe."},
+    {"title": "Restart your work connection app", "details": "If your company uses a secure connection app, disconnect and reconnect using the company sign-in. Do not turn off security settings or install a different connection app."},
+    {"title": "Restart your device", "details": "Save your work, restart your computer, and test again. If several people are affected, let IT know; the problem may be with a shared service."}
+  ]
+}

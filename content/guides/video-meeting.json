@@ -1,0 +1,16 @@
+{
+  "slug": "video-meeting",
+  "title": "Fix camera or microphone problems in a meeting",
+  "summary": "Check the meeting settings and device permissions so people can see or hear you.",
+  "read_time_minutes": 2,
+  "fix_time_minutes": 4,
+  "tags": ["camera", "microphone", "audio", "video", "meeting", "Teams", "Zoom"],
+  "symptoms": ["people cannot hear me", "my camera is black", "the meeting app cannot use my microphone"],
+  "steps": [
+    {"title": "Check the meeting controls", "details": "Make sure the microphone or camera is not muted or turned off inside the meeting. Choose the correct camera and microphone if more than one is listed."},
+    {"title": "Check the physical switch", "details": "Some laptops and headsets have a camera cover or mute button. Check that it is open or switched on."},
+    {"title": "Close other apps using the device", "details": "A different meeting or recording app may be using your camera or microphone. Close it and rejoin the meeting."},
+    {"title": "Allow access in device settings", "details": "Open your computer’s privacy settings and allow the meeting app to use the camera and microphone. Choose only the company-approved app."},
+    {"title": "Restart the meeting app", "details": "Leave the meeting, fully close the app, open it again, and rejoin. If the issue continues, tell IT which device and meeting app you use."}
+  ]
+}

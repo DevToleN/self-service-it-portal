@@ -1,0 +1,16 @@
+{
+  "slug": "account-and-mfa",
+  "title": "Set up your work account and sign-in check",
+  "summary": "Get into your work account and add a sign-in check so only you can approve access.",
+  "read_time_minutes": 3,
+  "fix_time_minutes": 8,
+  "tags": ["new starter", "password", "sign in", "multi-factor", "verification", "account"],
+  "symptoms": ["I cannot sign in", "I am a new employee", "I need to set up verification"],
+  "steps": [
+    {"title": "Open the welcome message", "details": "Use the sign-in link in the welcome email from your IT team. Check that the web address looks like your company’s usual sign-in page."},
+    {"title": "Create your password", "details": "Choose a long password you have not used for another account. Do not share it with anyone, including IT staff."},
+    {"title": "Add a sign-in check", "details": "Follow the page prompts to connect your work account to the company-approved sign-in app on your phone. This extra check may ask you to approve a number or enter a one-time code."},
+    {"title": "Save your recovery option", "details": "If offered, add a second approved way to prove it is you, such as a work phone number. Keep recovery codes somewhere private and safe."},
+    {"title": "Test your sign-in", "details": "Sign out, then sign in again and approve the check. If you did not start a sign-in, deny the request and tell IT."}
+  ]
+}

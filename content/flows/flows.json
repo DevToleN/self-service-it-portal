@@ -1,0 +1,200 @@
+[
+  {
+    "id": "vpn-connection",
+    "title": "I cannot connect to work tools",
+    "summary": "Check your internet and secure work connection one step at a time.",
+    "related_guide": "wifi-vpn",
+    "start": "internet-check",
+    "nodes": {
+      "internet-check": {
+        "kind": "question",
+        "prompt": "Can you open a regular website, like your company home page or a news site?",
+        "yes": "secure-connection",
+        "no": "fix-wifi"
+      },
+      "secure-connection": {
+        "kind": "question",
+        "prompt": "Does your company’s secure connection app say that you are connected?",
+        "yes": "work-app-check",
+        "no": "reconnect-secure-fix"
+      },
+      "work-app-check": {
+        "kind": "question",
+        "prompt": "After refreshing the work app, does it open now?",
+        "yes": "resolved",
+        "no": "vpn-escalate"
+      },
+      "fix-wifi": {
+        "kind": "fix",
+        "title": "Reconnect to the internet",
+        "steps": [
+          "Move closer to your Wi-Fi router or connect to a trusted wired network.",
+          "Turn Wi-Fi off for ten seconds, then turn it back on.",
+          "Restart your computer if ordinary websites still will not load."
+        ]
+      },
+      "reconnect-secure-fix": {
+        "kind": "fix",
+        "title": "Reconnect your secure work connection",
+        "steps": [
+          "Open your company-approved secure connection app.",
+          "Disconnect, then sign in and connect again.",
+          "If asked to approve a sign-in you did not start, deny it and contact IT."
+        ]
+      },
+      "resolved": {
+        "kind": "fix",
+        "title": "Great, you are connected",
+        "steps": ["You can return to your work. If the problem comes back, note when it happened."]
+      },
+      "vpn-escalate": {
+        "kind": "escalate",
+        "title": "Ask IT to take a look",
+        "message": "Your internet and secure connection checks did not restore access. Share the steps you tried and the exact message you see."
+      }
+    }
+  },
+  {
+    "id": "account-locked",
+    "title": "My work account is locked",
+    "summary": "Work through the safe recovery options for a locked or unavailable account.",
+    "related_guide": "password-reset",
+    "start": "password-known",
+    "nodes": {
+      "password-known": {
+        "kind": "question",
+        "prompt": "Are you sure you are using your current work password?",
+        "yes": "official-reset",
+        "no": "password-reset"
+      },
+      "official-reset": {
+        "kind": "question",
+        "prompt": "Can you open the official company sign-in page and choose “Forgot password”?",
+        "yes": "reset-works",
+        "no": "account-escalate"
+      },
+      "reset-works": {
+        "kind": "question",
+        "prompt": "Did the password reset finish and let you sign in?",
+        "yes": "account-restored",
+        "no": "account-escalate"
+      },
+      "password-reset": {
+        "kind": "fix",
+        "title": "Reset your work password",
+        "steps": [
+          "Open the official company sign-in page from a saved bookmark.",
+          "Choose “Forgot password” and follow the identity check.",
+          "Choose a new, unique password and update saved sign-ins on your devices."
+        ]
+      },
+      "account-restored": {
+        "kind": "fix",
+        "title": "Your account is working again",
+        "steps": ["Sign in to your work apps. If your device keeps rejecting the new password, update its saved sign-in."]
+      },
+      "account-escalate": {
+        "kind": "escalate",
+        "title": "Ask IT to unlock your account",
+        "message": "The safe self-service reset did not restore your sign-in. Do not send your password to anyone."
+      }
+    }
+  },
+  {
+    "id": "wifi-trouble",
+    "title": "My Wi-Fi keeps dropping",
+    "summary": "Find out whether the issue is your device, Wi-Fi signal, or internet service.",
+    "related_guide": "wifi-vpn",
+    "start": "other-device",
+    "nodes": {
+      "other-device": {
+        "kind": "question",
+        "prompt": "Can another device use the same Wi-Fi right now?",
+        "yes": "near-router",
+        "no": "router-restart"
+      },
+      "near-router": {
+        "kind": "question",
+        "prompt": "Does your connection improve when you move closer to the router?",
+        "yes": "wifi-signal-fix",
+        "no": "device-restart"
+      },
+      "router-restart": {
+        "kind": "question",
+        "prompt": "After restarting your router (if you are allowed to), does Wi-Fi work?",
+        "yes": "wifi-restored",
+        "no": "wifi-escalate"
+      },
+      "device-restart": {
+        "kind": "question",
+        "prompt": "After restarting your computer and reconnecting, is the connection steady?",
+        "yes": "wifi-restored",
+        "no": "wifi-escalate"
+      },
+      "wifi-signal-fix": {
+        "kind": "fix",
+        "title": "Improve the Wi-Fi signal",
+        "steps": [
+          "Work closer to the router or use a trusted wired connection.",
+          "Keep the router in an open space, away from thick walls if possible.",
+          "Ask your internet provider or IT about coverage if the weak signal continues."
+        ]
+      },
+      "wifi-restored": {
+        "kind": "fix",
+        "title": "Your connection is back",
+        "steps": ["Try the work app again. If it drops later, note the time and which devices were affected."]
+      },
+      "wifi-escalate": {
+        "kind": "escalate",
+        "title": "Ask for connection help",
+        "message": "The basic Wi-Fi checks did not restore a steady connection. Share which devices are affected and when it started."
+      }
+    }
+  },
+  {
+    "id": "backup-check",
+    "title": "I am not sure my files are backed up",
+    "summary": "Check your approved cloud storage and make sure a recent work file has synced.",
+    "related_guide": "cloud-backups",
+    "start": "approved-storage",
+    "nodes": {
+      "approved-storage": {
+        "kind": "question",
+        "prompt": "Do you know which company-approved cloud storage app to use?",
+        "yes": "signed-in",
+        "no": "storage-help"
+      },
+      "signed-in": {
+        "kind": "question",
+        "prompt": "Are you signed in with your work account and do you see a recent file marked as synced?",
+        "yes": "backup-confirmed",
+        "no": "sign-in-storage"
+      },
+      "sign-in-storage": {
+        "kind": "question",
+        "prompt": "After signing in and waiting for files to upload, can you see a recent file online?",
+        "yes": "backup-confirmed",
+        "no": "backup-escalate"
+      },
+      "storage-help": {
+        "kind": "fix",
+        "title": "Find your approved storage app",
+        "steps": [
+          "Check your new-starter guide or company app catalog.",
+          "Ask IT or your manager which storage app is approved before uploading work files."
+        ]
+      },
+      "backup-confirmed": {
+        "kind": "fix",
+        "title": "Your recent work file is backed up",
+        "steps": ["Keep using the approved storage app and check its sync status when you save important work."]
+      },
+      "backup-escalate": {
+        "kind": "escalate",
+        "title": "Ask IT to check file backup",
+        "message": "Your approved storage app did not show a recent file online after signing in. Do not delete the original file."
+      }
+    }
+  }
+]

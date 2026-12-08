@@ -1,0 +1,16 @@
+{
+  "slug": "printer-setup",
+  "title": "Connect to an office printer",
+  "summary": "Add a nearby company printer, check its name, and print a simple test page.",
+  "read_time_minutes": 2,
+  "fix_time_minutes": 7,
+  "tags": ["printer", "printing", "office", "device", "setup"],
+  "symptoms": ["I cannot find the office printer", "my document will not print", "I need to add a printer"],
+  "steps": [
+    {"title": "Connect to the company network", "details": "Join the approved office Wi-Fi or wired network. A printer may not appear when you are on a guest network."},
+    {"title": "Find the printer name", "details": "Check the label on the printer or ask a teammate for its exact name and location. Many nearby printers have similar names."},
+    {"title": "Add it from your device settings", "details": "Open your computer’s printer settings, choose the option to add a printer, and select the matching company printer. Follow any sign-in prompts."},
+    {"title": "Print a test page", "details": "Send a short test page. If it stays in the queue, check that the printer is on and has paper, then try once more."},
+    {"title": "Ask IT if it is still missing", "details": "Share the printer’s name, your computer type, and the wording of any error. Do not install printer software from an unofficial site."}
+  ]
+}
